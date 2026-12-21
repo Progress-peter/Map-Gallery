@@ -1,0 +1,12 @@
+code,name,colour
+10,Tree cover,#006400
+20,Shrubland,#ffbb22
+30,Grassland,#ffff4c
+40,Cropland,#f096ff
+50,Built-up,#fa0000
+60,Bare/sparse,#b4b4b4
+70,Snow/ice,#f0f0f0
+80,Water,#0064c8
+90,Herbaceous wetland,#0096a0
+95,Mangroves,#00cf75
+100,Moss/lichen,#fae6a0
