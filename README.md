@@ -15,9 +15,9 @@ A running cartography series of national and regional maps of Nigeria, built fro
 | [G1-3](G1-3_SahelTrend/) | Sahel Greening or Browning, 2001–2025 | Is northern Nigeria getting greener or browner, and where is the change real? | MODIS MOD13Q1 v061 NDVI | [Published](https://progress-akpan-portfolio.vercel.app/gallery/#sahel-greening-or-browning) (5 maps) |
 | [G1-4](G1-4_FireBelt/) | The Fire Belt of Nigeria | Where and when does Nigeria burn? | MODIS MCD64A1 v6.1 burned area | [Published](https://progress-akpan-portfolio.vercel.app/gallery/#the-fire-belt-of-nigeria) (4 maps) |
 | [G1-5](G1-5_Rainfall/) | Rainfall Gradient and Anomaly | How does rainfall change from coast to Sahel, and how did 2025 compare with normal? | CHIRPS v2.0 daily rainfall | [Published](https://progress-akpan-portfolio.vercel.app/gallery/#rainfall-gradient-and-anomaly) (4 maps) |
-| [G1-6](G1-6_ForestLoss/) | Where Nigeria's Forests Fell, 2001–2024 | How much forest has Nigeria cleared since 2000, where, and when? | Hansen/UMD Global Forest Change v1.12 | Maps ready (5 maps) · gallery page coming |
-| [G1-7](G1-7_CityGrowth/) | How Nigeria's Cities Grew, 1975–2030 | When did each part of Abuja, Kano, Port Harcourt and Onitsha first become built up? | JRC GHSL P2023A GHS-BUILT-S | Maps ready (5 maps) · gallery page coming |
-| [G1-8](G1-8_LandCover/) | Nigeria at 10 m: Land Cover | What covers Nigeria's land, and how does it change from state to state? | ESA WorldCover v200 (2021) | Maps ready (4 maps) · gallery page coming |
+| [G1-6](G1-6_ForestLoss/) | Where Nigeria's Forests Fell, 2001–2024 | How much forest has Nigeria cleared since 2000, where, and when? | Hansen/UMD Global Forest Change v1.12 | [Published](https://progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell) (5 maps) |
+| [G1-7](G1-7_CityGrowth/) | How Nigeria's Cities Grew, 1975–2030 | When did each part of Abuja, Kano, Port Harcourt and Onitsha first become built up? | JRC GHSL P2023A GHS-BUILT-S | [Published](https://progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew) (5 maps) |
+| [G1-8](G1-8_LandCover/) | Nigeria at 10 m: Land Cover | What covers Nigeria's land, and how does it change from state to state? | ESA WorldCover v200 (2021) | [Published](https://progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m) (4 maps) |
 
 ## How each set is made
 

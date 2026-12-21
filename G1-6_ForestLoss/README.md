@@ -4,7 +4,7 @@
 
 Five maps of 24 years of Landsat-based forest loss: the share and the area each state lost, the year each state lost the most, and a close look at the three most forested southern states, Cross River, Ondo and Edo.
 
-**Gallery page:** coming soon at [progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell](https://progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell)
+**Live project:** [progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell](https://progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell)
 
 ![Where Nigeria's Forests Fell](previews/MG06_Map1_PercentLost.jpg)
 

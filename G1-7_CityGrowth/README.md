@@ -4,7 +4,7 @@
 
 Five maps of built-up land within 30 km of Abuja, Kano, Port Harcourt and Onitsha: one overview and one page per city, each 100 m cell coloured by the five-year epoch in which it was first built.
 
-**Gallery page:** coming soon at [progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew](https://progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew)
+**Live project:** [progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew](https://progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew)
 
 ![How Nigeria's Cities Grew](previews/MG07_Map1_FourCities.jpg)
 

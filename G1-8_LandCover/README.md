@@ -4,7 +4,7 @@
 
 Four maps from ESA WorldCover 2021: the national picture, Port Harcourt at full 10 m resolution, each state's main land cover, and where Nigeria farms.
 
-**Gallery page:** coming soon at [progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m](https://progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m)
+**Live project:** [progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m](https://progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m)
 
 ![Nigeria at 10 m](previews/MG08_Map1_NationalLandCover.jpg)
 
