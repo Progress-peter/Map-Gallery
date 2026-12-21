@@ -4,6 +4,8 @@
 
 Four maps of Nigeria's rainfall from CHIRPS daily data: the 1991–2020 normal, the 2025 total, the 2025 anomaly per pixel, and the 2025 anomaly per state.
 
+**Live project:** [progress-akpan-portfolio.vercel.app/gallery/#rainfall-gradient-and-anomaly](https://progress-akpan-portfolio.vercel.app/gallery/#rainfall-gradient-and-anomaly)
+
 ![A Wet North, a Dry South: rainfall anomaly 2025](previews/MG05_Map3_RainfallAnomaly.jpg)
 
 ## Key findings
@@ -43,16 +45,20 @@ Rainfall falls steadily from more than 3,000 mm on the Niger Delta coast to unde
 | File | What it does |
 | --- | --- |
 | [`MapGallery_05_Rainfall.js`](MapGallery_05_Rainfall.js) | Earth Engine script: the full analysis, Console summaries and all exports to Google Drive |
+| [`Rainfall_ArcGISPro_MapBuilder.py`](Rainfall_ArcGISPro_MapBuilder.py) | ArcPy script: loads the exports into ArcGIS Pro 3.x, clips the rasters, styles the layers, builds four A4 layouts (with degree labels on all sides) and exports PDF + PNG |
 | [`render_layouts.py`](render_layouts.py) | Python (rasterio, geopandas, matplotlib) script that draws the four A4 layouts at 300 dpi, in WGS 1984 UTM Zone 32N with degree labels on all sides |
 | `results_rain_by_state.csv` | Per-state normal, 2025 total and anomaly |
 | `previews/` | Compressed previews of the four maps |
+| `maps/` | The finished maps: 300 dpi PNG and PDF |
 
 ### Reproduce it
 
 1. Run `MapGallery_05_Rainfall.js` in the [Earth Engine Code Editor](https://code.earthengine.google.com) and start the five export tasks.
 2. Download the `GEE_MapGallery_05_Rainfall` folder from Google Drive.
-3. Run `python render_layouts.py GEE_MapGallery_05_Rainfall Map_Exports` (needs numpy, geopandas, rasterio, pyproj, matplotlib and the Inter font).
+3. **ArcGIS Pro:** in ArcGIS Pro 3.0+, set `DATA_DIR` in `Rainfall_ArcGISPro_MapBuilder.py` if you used a folder other than `C:\GIS\GEE_MapGallery_05_Rainfall`, then run it from the Python window:
+   `exec(open(r"C:\GIS\GEE_MapGallery_05_Rainfall\Rainfall_ArcGISPro_MapBuilder.py", encoding="utf-8").read())`
+4. **Or without ArcGIS Pro:** run `python render_layouts.py GEE_MapGallery_05_Rainfall Map_Exports` (needs numpy, geopandas, rasterio, pyproj, matplotlib and the Inter font).
 
 ## Data credits
 
-UCSB Climate Hazards Center, CHIRPS v2.0 · FAO GAUL 2015 · Processed in Google Earth Engine. Maps: Progress Peter Akpan, December 2026.
+UCSB Climate Hazards Center, CHIRPS v2.0 · FAO GAUL 2015 · Processed in Google Earth Engine. Maps: Progress Peter Akpan, April 2026.

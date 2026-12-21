@@ -169,7 +169,7 @@ def credits(fig):
              "Boundaries: FAO GAUL 2015 (level 1)."]
     for i, l in enumerate(lines):
         fig.text(*px(1210, 1068 + i * 26.5), l, fontsize=7, color=GREY, va="center")
-    fig.text(*px(1210, 1169), "Map: Progress Peter Akpan · December 2026", fontsize=7,
+    fig.text(*px(1210, 1169), "Map: Progress Peter Akpan · April 2026", fontsize=7,
              color=GREY, va="center")
     fig.text(*px(1210, 1187), "Projection: WGS 1984 UTM Zone 32N", fontsize=7,
              color=GREY, va="center")
@@ -185,6 +185,7 @@ def finish(fig, ax, name):
     ax.set_xlim(EXT[0], EXT[1]); ax.set_ylim(EXT[2], EXT[3])
     ax.set_xlabel(""); ax.set_ylabel("")
     fig.savefig(f"{OUT}/{name}.png", dpi=300)
+    fig.savefig(f"{OUT}/{name}.pdf")
     plt.close(fig)
     print("saved", name)
 

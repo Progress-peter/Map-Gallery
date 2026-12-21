@@ -4,6 +4,8 @@
 
 Four maps of 25 years of satellite-detected burned area across Nigeria: how often each place burned, the month it usually burns, which states burn most, and whether burning is rising or falling.
 
+**Live project:** [progress-akpan-portfolio.vercel.app/gallery/#the-fire-belt-of-nigeria](https://progress-akpan-portfolio.vercel.app/gallery/#the-fire-belt-of-nigeria)
+
 ![The Fire Belt of Nigeria: years burned, 2001–2025](previews/MG04_Map1_BurnFrequency.jpg)
 
 ## Key findings
@@ -49,6 +51,7 @@ The fire belt runs across the Guinea and Sudan savanna, from Kwara and Niger in 
 | [`render_layouts.py`](render_layouts.py) | Python (rasterio, geopandas, matplotlib) script that draws the same four layouts outside ArcGIS Pro |
 | `results_burned_by_*.csv` | Per-state and per-year results |
 | `previews/` | Compressed previews of the four maps |
+| `maps/` | The finished maps: 300 dpi PNG and PDF |
 
 ### Reproduce it
 

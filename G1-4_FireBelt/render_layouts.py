@@ -139,6 +139,12 @@ def label_states(ax, gdf, fmt, fs=6.2):
 
 import matplotlib.patheffects  # noqa: E402
 
+
+def save(fig, name):
+    """300 dpi PNG + vector PDF."""
+    fig.savefig(OUT + name + ".png", dpi=300)
+    fig.savefig(OUT + name + ".pdf")
+
 MODIS_SRC = ("Data: MODIS MCD64A1 v6.1 burned area (500 m),\nNASA LP DAAC, processed in Google Earth Engine.\n"
              "Boundaries: FAO GAUL 2015 (level 1).")
 
@@ -151,7 +157,7 @@ legend_block(fig, [(LAND, "No burn detected")] + list(zip(cols, ["1–2 years", 
              "Years burned (of 25)")
 note(fig, "Nigeria averaged 78,728 km² of burned land per year.\nThe belt runs across the Guinea and Sudan\nsavanna, from Kwara and Niger to Borno and\nTaraba. Densely farmed Kano, Katsina and Jigawa,\nand the coastal south, burn least.", 0.58)
 furniture(fig, ax, MODIS_SRC)
-fig.savefig(OUT + "MG04_Map1_BurnFrequency.png")
+save(fig, "MG04_Map1_BurnFrequency")
 plt.close(fig)
 
 # ---------------- G1-4 Map 2: peak burn month ----------------
@@ -167,7 +173,7 @@ legend_block(fig, [(mcols[i], (f"{months[i]}  ({share[i]:.1f}% of burned area)" 
              "Peak month")
 note(fig, "January is the peak month on 50.7% of burned\nland; December–February together cover 81.6%.\nBurning follows the harmattan dry season.\nThe far northeast peaks earliest, in\nOctober–November.", 0.40)
 furniture(fig, ax, MODIS_SRC)
-fig.savefig(OUT + "MG04_Map2_PeakBurnMonth.png")
+save(fig, "MG04_Map2_PeakBurnMonth")
 plt.close(fig)
 
 # ---------------- G1-4 Map 3: % of state burned per year ----------------
@@ -181,7 +187,7 @@ label_states(ax, states, lambda r: f"{r.ADM1_NAME}\n{r.pct_yr:.1f}%")
 legend_block(fig, list(zip(bcols, ["Under 1%", "1–5%", "5–10%", "10–15%", "15–20%"])), "Share burned per year")
 note(fig, "Niger burns the most: 19.1% of its area each\nyear (13,552 km²). Benue (16.0%), Borno (13.7%)\nand Enugu (13.6%) follow. Coastal states such\nas Bayelsa, Akwa Ibom and Lagos burn under 1%.", 0.62)
 furniture(fig, ax, MODIS_SRC)
-fig.savefig(OUT + "MG04_Map3_StatePercentBurned.png")
+save(fig, "MG04_Map3_StatePercentBurned")
 plt.close(fig)
 
 # ---------------- G1-4 Map 4: national trend chart layout ----------------
@@ -220,7 +226,7 @@ sax.set_xlim(0, 16)
 fig.text(0.03, 0.075, "Burned area fell from an average of 105,283 km² a year in 2001–2007 to 67,295 km² a year in 2009–2025.",
          fontsize=10, color=INK)
 fig.text(0.03, 0.035, MODIS_SRC.replace("\n", " ") + f"   Chart: {AUTHOR} · {DATE}", fontsize=7.2, color=MUTED)
-fig.savefig(OUT + "MG04_Map4_BurnedAreaTrend.png")
+save(fig, "MG04_Map4_BurnedAreaTrend")
 plt.close(fig)
 
 print("done")
