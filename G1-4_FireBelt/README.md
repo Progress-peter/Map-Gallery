@@ -6,7 +6,7 @@ Four maps of 25 years of satellite-detected burned area across Nigeria: how ofte
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#the-fire-belt-of-nigeria](https://progress-akpan-portfolio.vercel.app/gallery/#the-fire-belt-of-nigeria)
 
-![The Fire Belt of Nigeria: years burned, 2001–2025](previews/MG04_Map1_BurnFrequency.jpg)
+![The Fire Belt of Nigeria: years burned, 2001–2025](previews/MG04_Map1_BurnFrequency_3D.jpg)
 
 ## Key findings
 
@@ -28,9 +28,9 @@ The fire belt runs across the Guinea and Sudan savanna, from Kwara and Niger in 
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [The Fire Belt of Nigeria](previews/MG04_Map1_BurnFrequency.jpg) | Number of years burned out of 25, per 500 m pixel |
-| 2 | [When Nigeria Burns](previews/MG04_Map2_PeakBurnMonth.jpg) | Peak burn month (most common month of burning) |
-| 3 | [Which States Burn Most](previews/MG04_Map3_StatePercentBurned.jpg) | Average share of each state burned per year (%) |
+| 1 | [The Fire Belt of Nigeria](previews/MG04_Map1_BurnFrequency_3D.jpg) | Mean years burned out of 25, in 3D per 100 km² hexagon |
+| 2 | [When Nigeria Burns](previews/MG04_Map2_PeakBurnMonth_Relief.jpg) | Peak burn month (most common month of burning) |
+| 3 | [Which States Burn Most](previews/MG04_Map3_StatePercentBurned_3D.jpg) | Average share of each state burned per year (%), in 3D |
 | 4 | [Is Nigeria Burning Less?](previews/MG04_Map4_BurnedAreaTrend.jpg) | National burned area per year + the ten states with the most land burned |
 
 ## Method
@@ -41,6 +41,10 @@ The fire belt runs across the Guinea and Sudan savanna, from Kwara and Niger in 
 4. **Peak burn month:** the mode of the calendar month across every monthly image where `BurnDate > 0`.
 5. **Burned area:** yearly burned pixels × pixel area, summed per state (FAO GAUL 2015 level 1) and for Nigeria, in EPSG:4326 at 500 m. State shares use the pixel-summed state area (Nigeria: 908,972 km²).
 6. **Shapefile fix:** some GAUL level-1 geometries carry stray line pieces, which shapefiles reject; the script keeps only the polygon parts for the SHP export.
+
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals: raised relief from the Copernicus GLO-30 DEM, or a 3D view in which height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` and the ArcPy builder still draw the flat versions.
 
 ## Files
 
