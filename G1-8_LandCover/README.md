@@ -6,7 +6,7 @@ Four maps from ESA WorldCover 2021: the national picture, Port Harcourt at full 
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m](https://progress-akpan-portfolio.vercel.app/gallery/#nigeria-at-10-m)
 
-![Nigeria at 10 m](previews/MG08_Map1_NationalLandCover.jpg)
+![Nigeria's Land Cover in Relief](previews/MG08_Map1_NationalLandCover_Relief.jpg)
 
 ## Key findings
 
@@ -32,10 +32,10 @@ Shares are from the per-state totals in [`results_landcover_by_state.csv`](resul
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [Nigeria at 10 m](previews/MG08_Map1_NationalLandCover.jpg) | National land cover with a Port Harcourt inset |
+| 1 | [Nigeria's Land Cover in Relief](previews/MG08_Map1_NationalLandCover_Relief.jpg) | National land cover over shaded relief |
 | 2 | [Port Harcourt at 10 m](previews/MG08_Map2_PortHarcourt10m.jpg) | 40 × 40 km window at full 10 m resolution |
 | 3 | [Each State's Main Land Cover](previews/MG08_Map3_MainClassByState.jpg) | Largest class in each state |
-| 4 | [Where Nigeria Farms](previews/MG08_Map4_CroplandShare.jpg) | Cropland share by state |
+| 4 | [Where Nigeria Farms](previews/MG08_Map4_CroplandShare_3D.jpg) | Cropland share by state, in 3D |
 
 ## Method
 
@@ -45,6 +45,10 @@ Shares are from the per-state totals in [`results_landcover_by_state.csv`](resul
 4. **Class areas:** `pixelArea()` grouped by class at native 10 m, per state (FAO GAUL 2015 level 1) and nationally.
 5. **Print preview:** the 30 m national GeoTIFF is 112 MB, so the national page is drawn from a 300 m copy made by Earth Engine's own downsampling. Areas are always from the 10 m data.
 6. **Legend:** official WorldCover colours (`results_legend.csv`). Snow/ice and moss/lichen do not occur in Nigeria.
+
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals: raised relief from the Copernicus GLO-30 DEM, or a 3D view in which height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` still draws the flat versions.
 
 ## Files
 
