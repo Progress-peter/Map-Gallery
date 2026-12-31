@@ -6,7 +6,7 @@ Four maps of Nigeria's rainfall from CHIRPS daily data: the 1991–2020 normal, 
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#rainfall-gradient-and-anomaly](https://progress-akpan-portfolio.vercel.app/gallery/#rainfall-gradient-and-anomaly)
 
-![A Wet North, a Dry South: rainfall anomaly 2025](previews/MG05_Map3_RainfallAnomaly.jpg)
+![A Wet North, a Dry South: rainfall anomaly 2025](previews/MG05_Map3_RainfallAnomaly_3D.jpg)
 
 ## Key findings
 
@@ -26,9 +26,9 @@ Rainfall falls steadily from more than 3,000 mm on the Niger Delta coast to unde
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [Nigeria's Rainfall Gradient](previews/MG05_Map1_RainfallClimatology.jpg) | Average yearly rainfall, 1991–2020 (mm) |
-| 2 | [Rainfall in 2025](previews/MG05_Map2_Rainfall2025.jpg) | Total rainfall, January–December 2025 (mm), same classes as Map 1 |
-| 3 | [A Wet North, a Dry South](previews/MG05_Map3_RainfallAnomaly.jpg) | 2025 rainfall as % above or below the 1991–2020 average, per pixel |
+| 1 | [Nigeria's Rainfall Gradient](previews/MG05_Map1_RainfallClimatology_Relief.jpg) | Average yearly rainfall, 1991–2020 (mm) |
+| 2 | [Rainfall in 2025](previews/MG05_Map2_Rainfall2025_Relief.jpg) | Total rainfall, January–December 2025 (mm), same classes as Map 1 |
+| 3 | [A Wet North, a Dry South](previews/MG05_Map3_RainfallAnomaly_3D.jpg) | 2025 rainfall as % above or below the 1991–2020 average, in 3D per 100 km² hexagon |
 | 4 | [2025 Rainfall by State](previews/MG05_Map4_StateAnomaly.jpg) | 2025 anomaly per state, labelled |
 
 ## Method
@@ -39,6 +39,10 @@ Rainfall falls steadily from more than 3,000 mm on the Niger Delta coast to unde
 4. **Pixel anomaly:** (2025 total − normal) ÷ normal × 100.
 5. **State anomaly:** each state's mean normal and mean 2025 total (FAO GAUL 2015 level 1), then (2025 − normal) ÷ normal × 100. Each state's % can be checked against its two rainfall columns. The national 2.9% shortfall uses the same method; the average of all pixel anomalies is +0.6%, pulled up by large percentage gains in the dry north.
 6. **Shapefile fix:** some GAUL level-1 geometries carry stray line pieces, which shapefiles reject; the script keeps only the polygon parts for the SHP export.
+
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals: raised relief from the Copernicus GLO-30 DEM, or a 3D view in which height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` and the ArcPy builder still draw the flat versions.
 
 ## Files
 
