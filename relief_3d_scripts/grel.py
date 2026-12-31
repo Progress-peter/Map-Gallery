@@ -58,7 +58,7 @@ if on('17'):
     nat('MG08_Map1_NationalLandCover_Relief',"Nigeria's Land Cover in Relief",'Land cover, 2021 · ESA WorldCover classes over shaded relief',pal[w2],S,leg('Land cover 2021',it,pt),
      f'Cropland covers {n.c40:.1f}% of Nigeria, grassland\n{n.c30:.1f}% and tree cover {n.c10:.1f}%; built-up land is\n{n.c50:.1f}%.\n\nPercentages are measured at the original 10 m.\nThe map shows a coarser version of the same data.','Data: ESA WorldCover v200 (2021, 10 m), processed in Google Earth\nEngine; national view downsampled to 300 m for print.\nBoundaries: FAO GAUL 2015 (level 1).',top=(w2==80,rgb(soft[80])),stc='#4b4f52')
 # ---------------------------------------------------------------- Sahel
-if on('11') or on('12'):
+if on('11') or on('12') or on('m32'):
     s10=rd('s10'); x0,y0,x1,y1=s10.total_bounds; G=Frame((x0+x1)/2,(y0+y1)/2,(x1-x0)*1.05,12.55,5.22); Eg=np.nan_to_num(G.warp('dem_240m.tif','average')); in10=G.mask(s10)>0
     NOTE='MODIS MOD13Q1 v061 NDVI, 250 m, Jul–Oct means 2001–2025\n(QA ≤ 1), shown at 1 km. {}\nRelief: Copernicus DEM GLO-30, sun from the NW (315°),\nheights exaggerated. Boundaries: FAO GAUL 2015.\nProjection: Albers Equal Area (8.5°E; 6°N, 12°N), WGS 1984.\n'+AUTH
     def sahel(name,title,sub,fill,shade,legf,notes,data):
@@ -86,6 +86,13 @@ if on('11') or on('12'):
             p.T(.72,y-1.02,'Sparse / bare',fontsize=9,color=GREY); p.T(4.22,y-1.02,'Dense vegetation',fontsize=9,color=GREY,ha='right'); p.sw(.72,y-1.36,'#cfd6da','No data (water or too few images)',fs=9)
         sahel('MG03_Map3_MeanNDVI_Relief','The Baseline: How Green Is the North in the Rains?','Long-term mean growing-season NDVI (July–October), 2001–2025, over shaded relief',fil,relief(Eg,G.px),lf,
          'Average July–October NDVI across the study area is\n0.50. Greenness falls from the Guinea savanna in the\nsouth towards the Sahel edge in the far north. Read\nthe trend maps against this baseline: a +0.03 change\nmatters more where NDVI is low.','')
+    if on('m32'):
+        tc=G.warp(D+'tclass.tif','nearest',nod=-128); KC={1:"#2f8f6b",-1:"#b0702a",0:"#e4e2dc"}; w=np.nan_to_num(tc).astype(int); fil=np.array([rgb(KC[-1]),rgb(KC[0]),rgb(KC[1])])[w+1]; x=w[in10]; tt=pd.read_csv(REPO+'G1-3_SahelTrend/results_trend_by_state.csv').set_index('ADM1_NAME'); print('m32 map green/brown %',100*(x==1).mean(),100*(x==-1).mean(),'(orig 38.2 / 16.4)')
+        def lf(p,y):
+            p.head(.72,y,'Trend in growing-season NDVI'); y-=.3
+            for c,t in [(KC[1],'Significant greening  (38.2% of area)'),(KC[-1],'Significant browning  (16.4% of area)'),(KC[0],'No significant trend')]: p.sw(.72,y,c,t,fs=9.4,h=.19); y-=.27
+        sahel('MG03_Map2_TrendClass_Relief','Where the Change Is Statistically Real','Pixels whose 2001–2025 greenness trend passes a Mann-Kendall test (p < 0.05), over shaded relief',fil,relief(Eg,G.px,z=.7),lf,
+         f"Only trends unlikely to be chance are coloured. More\nthan a third of the area is significantly greener than\nin 2001. Katsina greened most ({tt.pct_green['Katsina']:.1f}% of its area).\nBrowning clusters in the south: Kebbi ({tt.pct_brown['Kebbi']:.1f}%),\nGombe ({tt.pct_brown['Gombe']:.1f}%) and Bauchi ({tt.pct_brown['Bauchi']:.1f}%).",'Significance: Mann-Kendall, p < 0.05.')
 # ---------------------------------------------------------------- forests
 if on('15') or on('16'):
     ft=pd.read_csv(REPO+'G1-6_ForestLoss/results_forest_loss_by_state.csv') .rename(columns=str).set_index('ADM1_NAME'); FO=['Cross River','Ondo','Edo']; foc=st[st.ADM1_NAME.isin(FO)]; x0,y0,x1,y1=foc.total_bounds

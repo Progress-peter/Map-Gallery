@@ -33,8 +33,8 @@ Shares are from the per-state totals in [`results_landcover_by_state.csv`](resul
 | # | Map | Shows |
 | --- | --- | --- |
 | 1 | [Nigeria's Land Cover in Relief](previews/MG08_Map1_NationalLandCover_Relief.jpg) | National land cover over shaded relief |
-| 2 | [Port Harcourt at 10 m](previews/MG08_Map2_PortHarcourt10m.jpg) | 40 × 40 km window at full 10 m resolution |
-| 3 | [Each State's Main Land Cover](previews/MG08_Map3_MainClassByState.jpg) | Largest class in each state |
+| 2 | [Port Harcourt at 10 m](previews/MG08_Map2_PortHarcourt10m_3D.jpg) | 40 × 40 km window: main class (colour) and built-up share (height) per 0.1 km² hexagon |
+| 3 | [Each State's Main Land Cover](previews/MG08_Map3_MainClassByState_3D.jpg) | Largest class in each state (colour) and its share (height) |
 | 4 | [Where Nigeria Farms](previews/MG08_Map4_CroplandShare_3D.jpg) | Cropland share by state, in 3D |
 
 ## Method

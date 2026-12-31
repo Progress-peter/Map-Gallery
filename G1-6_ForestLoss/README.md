@@ -6,7 +6,7 @@ Five maps of 24 years of Landsat-based forest loss: the share and the area each 
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell](https://progress-akpan-portfolio.vercel.app/gallery/#where-nigerias-forests-fell)
 
-![Where Nigeria's Forests Fell](previews/MG06_Map1_PercentLost.jpg)
+![Where Nigeria's Forests Fell](previews/MG06_Map1_PercentLost_3D.jpg)
 
 ## Key findings
 
@@ -27,9 +27,9 @@ Clearing has sped up: the last eight years saw more than four times the yearly l
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [Where Nigeria's Forests Fell](previews/MG06_Map1_PercentLost.jpg) | Share of each state's year-2000 forest lost, with yearly loss for Nigeria |
+| 1 | [Where Nigeria's Forests Fell](previews/MG06_Map1_PercentLost_3D.jpg) | Share of each state's year-2000 forest lost, in 3D |
 | 2 | [How Much Forest Each State Lost](previews/MG06_Map2_AreaLost_3D.jpg) | Forest lost in km² by state, in 3D |
-| 3 | [When Each State's Forest Fell Fastest](previews/MG06_Map3_PeakYear.jpg) | Each state's peak year of loss |
+| 3 | [When Each State's Forest Fell Fastest](previews/MG06_Map3_PeakYear_3D.jpg) | Each state's peak year of loss; height = km² cleared that year |
 | 4 | [The Forests That Remain](previews/MG06_Map4_ForestRemaining_Relief.jpg) | Cross River, Ondo and Edo: year-2000 forest still standing vs cleared |
 | 5 | [When the Forest Fell](previews/MG06_Map5_LossYear_Relief.jpg) | Cross River, Ondo and Edo: year each 30 m forest pixel was cleared |
 

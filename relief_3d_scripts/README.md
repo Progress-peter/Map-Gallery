@@ -10,6 +10,7 @@ Python scripts that draw the raised-relief and 3D editions of the Map Gallery (D
 | `g2.py` | G1-2 relief maps (run this first: `grel.py` reuses its shading) |
 | `grel.py` | Relief maps for G1-3, G1-4, G1-5, G1-6 and G1-8 |
 | `g3d.py` | All 3D maps, including Lake Chad (G1-1) |
+| `g4.py` | Second batch (state maps, Lake Chad 2–4, the four cities, Port Harcourt at 10 m) |
 
 **Inputs:** the Earth Engine exports of each set, placed in `data/` under the short names used in the scripts (for example `burn.tif` for `burn_frequency.tif`), plus the results tables in this repository. Set `DATA_DIR`, `REPO_DIR` and `OUT_DIR` to use other folders.
 

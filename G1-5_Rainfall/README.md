@@ -29,7 +29,7 @@ Rainfall falls steadily from more than 3,000 mm on the Niger Delta coast to unde
 | 1 | [Nigeria's Rainfall Gradient](previews/MG05_Map1_RainfallClimatology_Relief.jpg) | Average yearly rainfall, 1991–2020 (mm) |
 | 2 | [Rainfall in 2025](previews/MG05_Map2_Rainfall2025_Relief.jpg) | Total rainfall, January–December 2025 (mm), same classes as Map 1 |
 | 3 | [A Wet North, a Dry South](previews/MG05_Map3_RainfallAnomaly_3D.jpg) | 2025 rainfall as % above or below the 1991–2020 average, in 3D per 100 km² hexagon |
-| 4 | [2025 Rainfall by State](previews/MG05_Map4_StateAnomaly.jpg) | 2025 anomaly per state, labelled |
+| 4 | [2025 Rainfall by State](previews/MG05_Map4_StateAnomaly_3D.jpg) | 2025 anomaly per state, labelled, in 3D |
 
 ## Method
 

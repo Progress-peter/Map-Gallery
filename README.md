@@ -23,7 +23,7 @@ A running cartography series of national and regional maps of Nigeria, built fro
 
 1. **Analysis in Google Earth Engine.** A single JavaScript script per set (`MapGallery_0X_*.js`) filters the data, runs the analysis, prints the key numbers to the Console and exports GeoTIFFs, shapefiles and CSVs to Google Drive.
 2. **Cartography.** For G1-1 to G1-5, an ArcPy script per set loads the exports into a project, styles every layer, builds the layouts (title, legend, north arrow, scale bar, locator inset, credits) and exports each map to 300 dpi PNG and PDF. From G1-6 on, the same layouts are drawn by each set's `render_layouts.py` (rasterio, geopandas, matplotlib).
-3. **Relief and 3D editions.** In December 2026, 19 of the maps were redrawn in raised relief or 3D, and one new 3D map was added, using the scripts in [`relief_3d_scripts/`](relief_3d_scripts/).
+3. **Relief and 3D editions.** In December 2026, 34 of the maps were redrawn in raised relief or 3D, and one new 3D map was added, using the scripts in [`relief_3d_scripts/`](relief_3d_scripts/).
 4. **Write-up.** Every map is published with an explanation of the question, method and findings on the portfolio gallery page.
 
 ## Repository layout

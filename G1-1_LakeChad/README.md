@@ -29,9 +29,9 @@ The 2025 figure uses a different method from the JRC record (a simpler MNDWI wat
 | # | Map | Shows |
 | --- | --- | --- |
 | 1 | [How often is there water?](previews/MG01_Map1_Occurrence_3D.jpg) | JRC water occurrence, 1984–2021 (% of months with water), in 3D per 10 km² hexagon |
-| 2 | [Where water was gained and lost](previews/MG01_Map2_Transition.jpg) | JRC transition classes, first vs last year |
-| 3 | [Lake Chad's shifting shoreline](previews/MG01_Map3_Shoreline.jpg) | Shorelines for 1985, 2000, 2010, 2021 (JRC) and 2025 (Landsat) |
-| 4 | [Lake Chad in 2025](previews/MG01_Map4_Frequency2025.jpg) | Seasonal (25–75 %) and permanent (≥ 75 %) water from Landsat 8/9 |
+| 2 | [Where water was gained and lost](previews/MG01_Map2_Transition_3D.jpg) | Net area that gained or lost water, first vs last year, per 10 km² hexagon, in 3D |
+| 3 | [Lake Chad's shifting shoreline](previews/MG01_Map3_Shoreline_3D.jpg) | Water extent in 1985, 2000, 2010, 2021 (JRC) and 2025 (Landsat), as five 3D panels |
+| 4 | [Lake Chad in 2025](previews/MG01_Map4_Frequency2025_3D.jpg) | How often Landsat 8/9 saw water in 2025, per 10 km² hexagon, in 3D |
 
 ## Method
 

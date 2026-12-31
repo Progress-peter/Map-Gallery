@@ -6,7 +6,7 @@ Five maps of built-up land within 30 km of Abuja, Kano, Port Harcourt and Onitsh
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew](https://progress-akpan-portfolio.vercel.app/gallery/#how-nigerias-cities-grew)
 
-![How Nigeria's Cities Grew](previews/MG07_Map1_FourCities.jpg)
+![How Nigeria's Cities Grew](previews/MG07_Map1_FourCities_3D.jpg)
 
 ## Key findings
 
@@ -25,11 +25,11 @@ Abuja, the capital built from the late 1970s, grew fastest: 63 % of its 2020 bui
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [How Nigeria's Cities Grew](previews/MG07_Map1_FourCities.jpg) | First-built epoch for all four cities side by side |
-| 2 | [Abuja](previews/MG07_Map2_Abuja.jpg) | First-built epoch within 30 km of Abuja, with built area per epoch |
-| 3 | [Kano](previews/MG07_Map3_Kano.jpg) | The same for Kano |
-| 4 | [Port Harcourt](previews/MG07_Map4_PortHarcourt.jpg) | The same for Port Harcourt |
-| 5 | [Onitsha](previews/MG07_Map5_Onitsha.jpg) | The same for Onitsha |
+| 1 | [How Nigeria's Cities Grew](previews/MG07_Map1_FourCities_3D.jpg) | Built-up share (height) and first-built epoch (colour) for all four cities |
+| 2 | [Abuja](previews/MG07_Map2_Abuja_3D.jpg) | Built-up share and first-built epoch within 30 km of Abuja, in 3D |
+| 3 | [Kano](previews/MG07_Map3_Kano_3D.jpg) | The same for Kano |
+| 4 | [Port Harcourt](previews/MG07_Map4_PortHarcourt_3D.jpg) | The same for Port Harcourt |
+| 5 | [Onitsha](previews/MG07_Map5_Onitsha_3D.jpg) | The same for Onitsha |
 
 ## Method
 
@@ -53,6 +53,10 @@ Abuja, the capital built from the late 1970s, grew fastest: 63 % of its 2020 bui
 1. Run `MapGallery_07_CityGrowth.js` in the Earth Engine Code Editor and start the six export tasks.
 2. Download `GEE_MapGallery_07_CityGrowth` from Google Drive (and the G1-6 `forest_loss_by_state.shp` for state lines).
 3. `DATA_DIR=path/to/GEE_MapGallery_07_CityGrowth STATES_SHP=path/to/forest_loss_by_state.shp python render_layouts.py maps`
+
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals; in a 3D view, height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` still draws the flat versions.
 
 ## Data credits
 

@@ -28,9 +28,9 @@ The far north is greening; browning is concentrated along the southern edge of t
 | # | Map | Shows |
 | --- | --- | --- |
 | 1 | [Is the Sahel greening or browning?](previews/MG03_Map1_NDVITrend_Relief.jpg) | NDVI change per decade (Sen's slope) |
-| 2 | [Where the change is statistically real](previews/MG03_Map2_TrendClass.jpg) | Significant greening, browning or no trend |
+| 2 | [Where the change is statistically real](previews/MG03_Map2_TrendClass_Relief.jpg) | Significant greening, browning or no trend, over raised relief |
 | 3 | [The baseline](previews/MG03_Map3_MeanNDVI_Relief.jpg) | Mean July–October NDVI, 2001–2025 |
-| 4 | [State scorecard](previews/MG03_Map4_StateScorecard.jpg) | State choropleth + share greening / browning |
+| 4 | [State scorecard](previews/MG03_Map4_StateScorecard_3D.jpg) | Change per state in 3D + share greening / browning |
 | 5 | [Local hotspots by LGA](previews/MG03_Map5_LGABalance_3D.jpg) | Net greening balance for 239 LGAs, in 3D |
 
 ## Method
