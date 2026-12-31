@@ -6,7 +6,7 @@ Five maps of 25 rainy seasons of satellite greenness across ten northern states 
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#sahel-greening-or-browning](https://progress-akpan-portfolio.vercel.app/gallery/#sahel-greening-or-browning)
 
-![NDVI change per decade](previews/MG03_Map1_NDVITrend.jpg)
+![NDVI change per decade](previews/MG03_Map1_NDVITrend_Relief.jpg)
 
 ## Key findings
 
@@ -27,11 +27,11 @@ The far north is greening; browning is concentrated along the southern edge of t
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [Is the Sahel greening or browning?](previews/MG03_Map1_NDVITrend.jpg) | NDVI change per decade (Sen's slope) |
+| 1 | [Is the Sahel greening or browning?](previews/MG03_Map1_NDVITrend_Relief.jpg) | NDVI change per decade (Sen's slope) |
 | 2 | [Where the change is statistically real](previews/MG03_Map2_TrendClass.jpg) | Significant greening, browning or no trend |
-| 3 | [The baseline](previews/MG03_Map3_MeanNDVI.jpg) | Mean July–October NDVI, 2001–2025 |
+| 3 | [The baseline](previews/MG03_Map3_MeanNDVI_Relief.jpg) | Mean July–October NDVI, 2001–2025 |
 | 4 | [State scorecard](previews/MG03_Map4_StateScorecard.jpg) | State choropleth + share greening / browning |
-| 5 | [Local hotspots by LGA](previews/MG03_Map5_LGABalance.jpg) | Net greening balance for 239 LGAs |
+| 5 | [Local hotspots by LGA](previews/MG03_Map5_LGABalance_3D.jpg) | Net greening balance for 239 LGAs, in 3D |
 
 ## Method
 
@@ -44,6 +44,10 @@ The far north is greening; browning is concentrated along the southern edge of t
 6. **Quality rule:** pixels need at least 20 of 25 valid years (0.15% of pixels fail).
 7. **Zonal statistics:** mean slope and % area greening / browning per state and per LGA (FAO GAUL 2015 levels 1 and 2).
 
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals: raised relief from the Copernicus GLO-30 DEM, or a 3D view in which height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` and the ArcPy builder still draw the flat versions.
+
 ## Files
 
 | File | What it does |
@@ -53,6 +57,7 @@ The far north is greening; browning is concentrated along the southern edge of t
 | [`render_layouts.py`](render_layouts.py) | Python (rasterio, geopandas, matplotlib) script that draws the same five layouts outside ArcGIS Pro |
 | `results_trend_by_*.csv` | Per-state and per-LGA results |
 | `previews/` | Compressed previews of the five maps |
+| `maps/` | The relief and 3D maps: 300 dpi PNG and PDF |
 
 ### Reproduce it
 
