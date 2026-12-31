@@ -28,10 +28,10 @@ Clearing has sped up: the last eight years saw more than four times the yearly l
 | # | Map | Shows |
 | --- | --- | --- |
 | 1 | [Where Nigeria's Forests Fell](previews/MG06_Map1_PercentLost.jpg) | Share of each state's year-2000 forest lost, with yearly loss for Nigeria |
-| 2 | [How Much Forest Each State Lost](previews/MG06_Map2_AreaLost.jpg) | Forest lost in km² by state, with the top ten states |
+| 2 | [How Much Forest Each State Lost](previews/MG06_Map2_AreaLost_3D.jpg) | Forest lost in km² by state, in 3D |
 | 3 | [When Each State's Forest Fell Fastest](previews/MG06_Map3_PeakYear.jpg) | Each state's peak year of loss |
-| 4 | [The Forests That Remain](previews/MG06_Map4_ForestRemaining.jpg) | Cross River, Ondo and Edo: year-2000 forest still standing vs cleared |
-| 5 | [When the Forest Fell](previews/MG06_Map5_LossYear.jpg) | Cross River, Ondo and Edo: year each 30 m forest pixel was cleared |
+| 4 | [The Forests That Remain](previews/MG06_Map4_ForestRemaining_Relief.jpg) | Cross River, Ondo and Edo: year-2000 forest still standing vs cleared |
+| 5 | [When the Forest Fell](previews/MG06_Map5_LossYear_Relief.jpg) | Cross River, Ondo and Edo: year each 30 m forest pixel was cleared |
 
 ## Method
 
@@ -39,11 +39,15 @@ Clearing has sped up: the last eight years saw more than four times the yearly l
 2. **Forest in 2000:** `treecover2000 ≥ 30 %`.
 3. **Loss:** `loss = 1` inside year-2000 forest; the loss year is `lossyear + 2000`.
 4. **State statistics:** forest and loss area from `ee.Image.pixelArea()` at 30 m, summed per state (FAO GAUL 2015 level 1) in a batch export (`tileScale: 4`), with one column per loss year.
-5. **Focus rasters:** `loss_year` (byte, 1–24 = 2001–2024, 0 = no loss) and `forest2000` (byte) for Cross River, Ondo and Edo in EPSG:32632 at 30 m. The focus maps show them on a 120 m display grid.
+5. **Focus rasters:** `loss_year` (byte, 1–24 = 2001–2024, 0 = no loss) and `forest2000` (byte) for Cross River, Ondo and Edo in EPSG:32632 at 30 m. The focus maps show them on a 220 m display grid.
 6. **States with little forest:** 12 northern states had under 100 km² of forest in 2000, so their "% lost" is not meaningful; maps 1 and 3 hatch them.
 7. **Shapefile fix:** GAUL level-1 geometries carry stray line pieces, which shapefiles reject; the script keeps only the polygon parts for the SHP export.
 
 "Loss" here means tree-cover removal at 30 m. It includes plantation harvest and farm clearing as well as deforestation, and the dataset's methods changed over time, so year-to-year changes should be read as broad trends.
+
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals: raised relief from the Copernicus GLO-30 DEM, or a 3D view in which height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` still draws the flat versions.
 
 ## Files
 
