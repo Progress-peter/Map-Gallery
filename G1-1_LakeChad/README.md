@@ -6,7 +6,7 @@ Four maps of surface water across the Lake Chad basin, where Nigeria, Niger, Cha
 
 **Live project:** [progress-akpan-portfolio.vercel.app/gallery/#lake-chad-shrinking-shoreline](https://progress-akpan-portfolio.vercel.app/gallery/#lake-chad-shrinking-shoreline)
 
-![How often is there water? Lake Chad, 1984–2021](previews/MG01_Map1_Occurrence.jpg)
+![How often is there water? Lake Chad, 1984–2021](previews/MG01_Map1_Occurrence_3D.jpg)
 
 ## Key findings
 
@@ -28,7 +28,7 @@ The 2025 figure uses a different method from the JRC record (a simpler MNDWI wat
 
 | # | Map | Shows |
 | --- | --- | --- |
-| 1 | [How often is there water?](previews/MG01_Map1_Occurrence.jpg) | JRC water occurrence, 1984–2021 (% of months with water) |
+| 1 | [How often is there water?](previews/MG01_Map1_Occurrence_3D.jpg) | JRC water occurrence, 1984–2021 (% of months with water), in 3D per 10 km² hexagon |
 | 2 | [Where water was gained and lost](previews/MG01_Map2_Transition.jpg) | JRC transition classes, first vs last year |
 | 3 | [Lake Chad's shifting shoreline](previews/MG01_Map3_Shoreline.jpg) | Shorelines for 1985, 2000, 2010, 2021 (JRC) and 2025 (Landsat) |
 | 4 | [Lake Chad in 2025](previews/MG01_Map4_Frequency2025.jpg) | Seasonal (25–75 %) and permanent (≥ 75 %) water from Landsat 8/9 |
@@ -46,6 +46,10 @@ The 2025 figure uses a different method from the JRC record (a simpler MNDWI wat
 - The JRC series has whole years with no data over the lake, and the 1985 outline is incomplete for that reason, not because the lake was tiny.
 - MNDWI can miss water under reeds and floating vegetation, which are widespread in Lake Chad, and treats some wet, bare ground as water.
 
+## Relief and 3D editions
+
+The maps ending in `_Relief` or `_3D` were redrawn in December 2026 from the same data as the originals: raised relief from the Copernicus GLO-30 DEM, or a 3D view in which height shows the data value. They replace the earlier flat versions, which remain in this repository's history. Scripts: [`relief_3d_scripts/`](../relief_3d_scripts/). `render_layouts.py` and the ArcPy builder still draw the flat versions.
+
 ## Files
 
 | File | What it does |
@@ -56,6 +60,7 @@ The 2025 figure uses a different method from the JRC record (a simpler MNDWI wat
 | [`render_layouts.py`](render_layouts.py) | Python (rasterio, scipy, matplotlib) script that draws the four published layouts outside ArcGIS Pro, at 300 dpi |
 | `results_*.csv` | Annual water area 1985–2021 and the 2025 Landsat figures |
 | `previews/` | Compressed previews of the four maps |
+| `maps/` | The relief and 3D maps: 300 dpi PNG and PDF |
 
 ### Reproduce it
 
